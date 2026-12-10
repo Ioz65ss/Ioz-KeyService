@@ -4,6 +4,7 @@
         "key": "BANTITHEGR8",
         "expirydate": "01-01-2036",
         "Allowoffline": false
+        "bypass": true
     },
     {
         "device_id": "88E0B67D934789D3",
