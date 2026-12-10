@@ -2,8 +2,9 @@
     {
         "device_id": "715A97A36AB79E4D",
         "key": "BANTITHEGR8",
-        "expirydate": "01-01-2036",
-        "Allowoffline": false
+        "expirydate": " lifetime",
+        "Allowoffline": true
+        "bypass": true
     },
     {
         "device_id": "88E0B67D934789D3",
