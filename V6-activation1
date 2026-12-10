@@ -11,6 +11,7 @@
         "key": "BANTITHEGR9",
         "expirydate": "01-01-2036",
         "Allowoffline": false
+        "auto_unlock": true
     },
     {
         "device_id": "BDD062467999860E",
